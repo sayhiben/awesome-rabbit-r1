@@ -13,6 +13,7 @@ A list of resources (and related projects) for hacking on the Rabbit r1
 ## Contents
 
 - [Jailbreaks](#jailbreaks)
+- [Custom Firmware](#custom-firmware)
 - [Clients](#clients)
 - [Servers](#servers)
 - [Integrations & Utiliies](#integrations--utilities)
@@ -29,6 +30,10 @@ A list of resources (and related projects) for hacking on the Rabbit r1
    - [r1 escape guide for raspberry pi](https://gist.github.com/mark-wilsons-verizon-discounts/b33bfa40a5ea281ea72f12df039e5d50)
 - [Android on Rabbit r1](https://gist.github.com/veritas06/462844437bd8c5751b85d99c78c68fd8) - Instructions for using r1_escape to put Android on the r1.
 - [retr0id's r1 jailbreak](https://retr0.id/stuff/r1_jailbreak_next/) - Web-based / web-usb jailbreak. WIP but testable, join rabbitude discord for support.
+
+## Custom Firmware
+
+- [r1metal](https://github.com/nesdeq/r1metal-rabbit-r1) - Replaces Rabbit OS with Linux and a single Rust program, flashed from macOS or Linux.
 
 ## Clients
 
